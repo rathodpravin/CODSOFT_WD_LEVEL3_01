@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>MyShop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Header / Navbar -->
+  <header class="navbar">
+    <div class="logo border">MyShop</div>
+
+    <div class="location border">
+      <small>Deliver to</small>
+      <strong>India</strong>
+    </div>
+
+    <div class="search-bar border">
+      <input type="text" id="search" placeholder="Search products...">
+      <button>Search</button>
+    </div>
+
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="cart">
+      🛒 <span id="cart-count">0</span>
+
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Welcome to MyShop</h1>
+  </section>
+
+  <!-- Products -->
+  <section class="products" id="product-list">
+
+    <!-- 16 PRODUCTS (4 rows × 4) -->
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400">
+      <h3>Shoes</h3>
+      <p class="price">₹2999</p>
+      <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=400">
+      <h3>T-Shirt</h3>
+      <p class="price">₹999</p>
+      <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=400">
+      <h3>Dumbbells</h3>
+      <p class="price">₹1999</p>
+      <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1517433456452-f9633a875f6f?w=400">
+      <h3>Watch</h3>
+      <p class="price">₹4999</p>
+      <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+    <!-- ROW 2 -->
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1594737625785-a6cbdabd333c?w=400">
+      <h3>Yoga Mat</h3>
+      <p class="price">₹799</p>
+      <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1605296867424-35fc25c9212a?w=400">
+      <h3>Protein</h3>
+      <p class="price">₹2499</p>
+      <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1526401485004-46910ecc8e51?w=400">
+      <h3>Bottle</h3>
+      <p class="price">₹499</p>
+      <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=400" alt="Electronics">
+      <h3>Tracker</h3>
+      <p class="price">₹1999</p>
+      <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+    <!-- ROW 3 -->
+    <div class="product">
+      <img src="https://picsum.photos/400/300" alt="Random Image">
+      <h3>Bag</h3>
+      <p class="price">₹1299</p>
+      <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1579758629938-03607ccdbaba?w=400">
+      <h3>Treadmill</h3>
+      <p class="price">₹29999</p>
+      <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://images.pexels.com/photos/3762879/pexels-photo-3762879.jpeg?auto=compress&cs=tinysrgb&w=400"
+        alt="Beauty">
+      <h3>Beauty</h3>
+      <p class="price">₹999</p>
+      <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://images.pexels.com/photos/428340/pexels-photo-428340.jpeg?auto=compress&cs=tinysrgb&w=400"
+        alt="Jacket">
+      <h3>Jacket</h3>
+      <p class="price">₹2499</p>
+      <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+    <!-- ROW 4 -->
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=400">
+      <h3>Jeans</h3>
+      <p class="price">₹1799</p>
+      <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=400">
+      <h3>Sneakers</h3>
+      <p class="price">₹3499</p>
+      <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://images.pexels.com/photos/1124465/pexels-photo-1124465.jpeg?auto=compress&cs=tinysrgb&w=400"
+        alt="Cap">
+      <h3>Cap</h3>
+      <p class="price">₹399</p>
+      <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://images.pexels.com/photos/2905238/pexels-photo-2905238.jpeg?auto=compress&cs=tinysrgb&w=400"
+        alt="Backpack">
+      <h3>Backpack</h3>
+      <p class="price">₹1499</p>
+      <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+  </section>
+  <section class="contact">
+    <h1>Contact Us</h1>
+
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" id="name" required>
+      <input type="email" placeholder="Your Email" id="email" required>
+      <textarea placeholder="Your Message" id="message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+    <p id="successMsg"></p>
+  </section>
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 MyShop | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
